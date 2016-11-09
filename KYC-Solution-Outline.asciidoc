@@ -1,1 +1,11 @@
 = KYC (Know Your Customer) Blockchain based Solution 
+Ashish Banerjee <ashish@qzip.in>
+v0.1, 2016-11-09
+:toc: right
+
+This document outlines a solution that bridges the KYC (Know Your Customer Process), requirements of the regulator & the anonymous nature of the public blockchain networks like Ethereum. 
+ 
+== Motivation
+
+== Process Outline
+
