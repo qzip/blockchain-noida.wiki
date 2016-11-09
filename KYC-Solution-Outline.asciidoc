@@ -20,7 +20,9 @@ One common thread across all the regulations is to know who are your stakeholder
 
 For the purpose of this document, we use *"KYC"* as a moniker for Know your Stakeholders.
 
+None of the regulators across the world, allows for anonymous stakeholders. Whereas, open public Blockchain Networks like Bitcoin and Ethereum are Anonymous. 
 
+Thus a solution is needed for bridging the regulators' requirements with anonymous Blockchain Addresses. 
 
 == Process Outline
 
