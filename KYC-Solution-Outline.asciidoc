@@ -13,6 +13,11 @@ For example, in India, all companies must register with http://www.mca.gov.in/[M
 
 The Indian Banking Regulator https://www.rbi.org.in/[RBI, Reserve Bank of India] monitors all legal entities for complaince with https://en.wikipedia.org/wiki/Foreign_Exchange_Management_Act[Foreign Exchange Management Act], https://en.wikipedia.org/wiki/Prevention_of_Money_Laundering_Act,_2002[Prevention of Money Laundering Act, 2002]
 
+For financial sector https://en.wikipedia.org/wiki/NBFC_%26_MFI_in_India[non banking and micro finance companies], additional compliances are imposed. 
+
+Payments are regualted with http://www.npci.org.in/documents/Payment_and_Settlement_Systems_Act_2007.pdf[Payment and Settlement Systems Act 2007] 
+
+
 
 
 == Process Outline
