@@ -1,1 +1,52 @@
 = KYC (Know Your Customer) Blockchain based Solution 
+Ashish Banerjee <ashish@qzip.in>
+v0.1, 2016-11-09
+:toc: right
+
+This document outlines a solution that bridges the KYC (Know Your Customer Process), requirements of the regulator & the anonymous nature of the public blockchain networks like Ethereum. 
+
+A truly born in the Web 3.0 virtual organization, like https://www.ethereum.org/dao[DAO (Distributed Autonomous Organization)] does not need KYC process; For example, the first DAO has just https://www.ethereum.org/dao[identified the curtaors by their name], the members/share holders may choose to remain, anonymous or https://en.wikipedia.org/wiki/Pseudonym[pseudonomous]. 
+
+However, the organizations existing in physical world are regulated and must comply with KYC.  
+ 
+== Motivation
+Incorporated organizations operate under the law of the land, and are regulated by the Government Agencies. 
+
+For example, in India, all companies must register with http://www.mca.gov.in/[MCA, Ministry of Corporate Affairs] and depending on the type of the incorporation must comply with Companies Act, 1956, 2013 or Limited Liability Partnership Act, 2008. Further compliances are needed for http://incometaxindia.gov.in/[Income Tax], and for listed company http://www.sebi.gov.in/[SEBI (Securities and Exchange Board of India)] is an additional requirement. 
+
+The Indian Banking Regulator https://www.rbi.org.in/[RBI, Reserve Bank of India] monitors all legal entities for complaince with https://en.wikipedia.org/wiki/Foreign_Exchange_Management_Act[Foreign Exchange Management Act], https://en.wikipedia.org/wiki/Prevention_of_Money_Laundering_Act,_2002[Prevention of Money Laundering Act, 2002]
+
+For financial sector https://en.wikipedia.org/wiki/NBFC_%26_MFI_in_India[non banking and micro finance companies], additional compliances are imposed. 
+
+Payments are regualted with http://www.npci.org.in/documents/Payment_and_Settlement_Systems_Act_2007.pdf[Payment and Settlement Systems Act 2007] 
+
+One common thread across all the regulations is to know who are your stakeholders. For Indian citizens, Know your Customer process can be implemented electronically through the https://uidai.gov.in/images/commdoc/ekyc_policy_note_18122012.pdf[eKYC service].     
+
+For the purpose of this document, we use *"KYC"* as a moniker for Know your Stakeholders.
+
+None of the regulators across the world, allows for anonymous stakeholders. Whereas, open public Blockchain Networks like Bitcoin and Ethereum are Anonymous. 
+
+Thus a solution is needed for bridging the regulators' requirements with the anonymous Blockchain Addresses. 
+
+=== Solution Domain
+.Some of the use cases, the KYC process is useful for : 
+. Crowdfunding
+.. P2P (Peer to Peer Lending)
+.. Equity & Project Funding.
+. Exchanging fiat currency with cryptocurrencies
+. Corporate Voting
+. Loyalty Points
+. Utility recharging and Bill Payments
+. Financial Supply Chain
+. Bidding and Marketplaces
+
+=== Digital Identity 
+All Indian residents, down to the very bottom of the https://en.wikipedia.org/wiki/The_Fortune_at_the_Bottom_of_the_Pyramid[economic pyramid],can and do have a digital identity called https://resident.uidai.net.in/[AADHAAR ID, issued by Unique Identification Authority of India] 
+
+__Section 18 of The Information Technology Act, 2000 provides the required legal sanctity to the digital signatures based on asymmetric cryptosystems. The digital signatures are now accepted at par with handwritten signatures and the electronic documents that have been digitally signed are treated at par with paper documents.
+__ - source http://www.cca.gov.in/cca/?q=about.html[CCA website]
+
+Also, directors of companies, high value tax payer, bidders of any government tenders must has a PKI digital signature, issued by the licensees of the http://www.cca.gov.in/cca/[Controller of Certifying Authorities(CCA)]
+
+== Process Outline
+

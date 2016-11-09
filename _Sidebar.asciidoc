@@ -1,1 +1,1 @@
-eKYC
+https://github.com/qzip/solutions/wiki/KYC-Solution-Outline[KYC]
