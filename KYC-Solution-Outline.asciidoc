@@ -29,7 +29,7 @@ None of the regulators across the world, allows for anonymous stakeholders. Wher
 Thus a solution is needed for bridging the regulators' requirements with the anonymous Blockchain Addresses. 
 
 === Solution Domain
-.The KYC process is useful for : 
+.Some of the use cases, the KYC process is useful for : 
 . Crowdfunding
 .. P2P (Peer to Peer Lending)
 .. Equity & Project Funding.
