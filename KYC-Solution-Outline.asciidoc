@@ -22,7 +22,17 @@ For the purpose of this document, we use *"KYC"* as a moniker for Know your Stak
 
 None of the regulators across the world, allows for anonymous stakeholders. Whereas, open public Blockchain Networks like Bitcoin and Ethereum are Anonymous. 
 
-Thus a solution is needed for bridging the regulators' requirements with anonymous Blockchain Addresses. 
+Thus a solution is needed for bridging the regulators' requirements with the anonymous Blockchain Addresses. 
+
+=== Solution Domain
+.The KYC process is useful for : 
+. Crowdfunding
+.. P2P (Peer to Peer Lending)
+.. Equity & Project Funding.
+. Exchanging fiat currency with cryptocurrencies
+. Corporate Voting
+. Loyalty Points
+. Utility recharging and Bill Payments
 
 == Process Outline
 
