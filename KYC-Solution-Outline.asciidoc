@@ -4,6 +4,10 @@ v0.1, 2016-11-09
 :toc: right
 
 This document outlines a solution that bridges the KYC (Know Your Customer Process), requirements of the regulator & the anonymous nature of the public blockchain networks like Ethereum. 
+
+A truly born in the Web 3.0 virtual organization, like https://www.ethereum.org/dao[DAO (Distributed Autonomous Organization)] does not need KYC process; For example, the first DAO has just https://www.ethereum.org/dao[identified the curtaors by their name], the members/share holders may choose to remain, anonymous or https://en.wikipedia.org/wiki/Pseudonym[pseudonomous]. 
+
+However, the organizations existing in physical world are regulated and must comply with KYC.  
  
 == Motivation
 Incorporated organizations operate under the law of the land, and are regulated by the Government Agencies. 
@@ -33,6 +37,16 @@ Thus a solution is needed for bridging the regulators' requirements with the ano
 . Corporate Voting
 . Loyalty Points
 . Utility recharging and Bill Payments
+. Financial Supply Chain
+. Bidding and Marketplaces
+
+=== Digital Identity 
+All Indian residents, down to the very bottom of the https://en.wikipedia.org/wiki/The_Fortune_at_the_Bottom_of_the_Pyramid[economic pyramid],can and do have a digital identity called https://resident.uidai.net.in/[AADHAAR ID, issued by Unique Identification Authority of India] 
+
+__Section 18 of The Information Technology Act, 2000 provides the required legal sanctity to the digital signatures based on asymmetric cryptosystems. The digital signatures are now accepted at par with handwritten signatures and the electronic documents that have been digitally signed are treated at par with paper documents.
+__ - source http://www.cca.gov.in/cca/?q=about.html[CCA website]
+
+Also, directors of companies, high value tax payer, bidders of any government tenders must has a PKI digital signature, issued by the licensees of the http://www.cca.gov.in/cca/[Controller of Certifying Authorities(CCA)]
 
 == Process Outline
 
