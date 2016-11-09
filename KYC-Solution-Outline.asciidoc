@@ -6,6 +6,14 @@ v0.1, 2016-11-09
 This document outlines a solution that bridges the KYC (Know Your Customer Process), requirements of the regulator & the anonymous nature of the public blockchain networks like Ethereum. 
  
 == Motivation
+Incorporated organizations operate under the law of the land, and are regulated by the Government Agencies. 
+
+.Indian Regulators
+For example, in India, all companies must register with http://www.mca.gov.in/[MCA, Ministry of Corporate Affairs] and depending on the type of the incorporation must comply with Companies Act, 1956, 2013 or Limited Liability Partnership Act, 2008. Further compliances are needed for http://incometaxindia.gov.in/[Income Tax], and for listed company http://www.sebi.gov.in/[SEBI (Securities and Exchange Board of India)] is an additional requirement. 
+
+The Indian Banking Regulator https://www.rbi.org.in/[RBI, Reserve Bank of India] monitors all legal entities for complaince with https://en.wikipedia.org/wiki/Foreign_Exchange_Management_Act[Foreign Exchange Management Act], https://en.wikipedia.org/wiki/Prevention_of_Money_Laundering_Act,_2002[Prevention of Money Laundering Act, 2002]
+
+
 
 == Process Outline
 
