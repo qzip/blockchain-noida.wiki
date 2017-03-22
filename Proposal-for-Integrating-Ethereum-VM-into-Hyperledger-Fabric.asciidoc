@@ -1,0 +1,9 @@
+= Plugin Ethereum VM into Hyperledger Fabric
+
+The idea is to plugin the Ethereum VM into Hyperledger Fabric so that we can leverage existing smart contracts as well as safeguard our investments in Smart Contract by reusing them for multiple platforms.
+ 
+== Resources
+https://www.altoros.com/blog/wp-content/uploads/2016/04/Ethereum.pdf[A similar proposal]
+
+https://blog.ethereum.org/2016/06/02/go-ethereums-jit-evm/[Go Ethereum JIT VM blog]
+
