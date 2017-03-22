@@ -1,4 +1,11 @@
-= Welcome to the solutions wiki!
+= Blockchain Noida MeetUp 
 
-*WORK-IN-PROGRESS*
+We are organized into three meetups:
+
+. https://www.meetup.com/hyperledger-noida/[Hyperledger Noida Meetup]
+. https://www.meetup.com/Noida-Blockchain-Technology/[Noida Blockchain Technology & Applications Meetup]
+. https://www.meetup.com/hyperledger-mumbai/[Hyperledger Mumbai]
+
+We have Our meetup https://goo.gl/D4fGDp[microsite] and  https://smartcontractpf.slack.com[Slack] conversations organized into channels.  
+
 
